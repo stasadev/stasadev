@@ -11,26 +11,26 @@ My name is Stas.
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--RECENT_ACTIVITY:start-->
-1. 👍 Approved [#9160](https://github.com/ddev/ddev/pull/9160#pullrequestreview-6004003211) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-2. 💬 Commented on [#9153](https://github.com/ddev/ddev/pull/9153#discussion_r4641449440) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-3. 💬 Commented on [#9153](https://github.com/ddev/ddev/pull/9153#discussion_r4641449193) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-4. ❗️ Opened issue [#786](https://github.com/ddev/ddev.com/issues/786) in [ddev/ddev.com](https://github.com/ddev/ddev.com)<br>
-5. ❗️ Opened issue [#28](https://github.com/ddev/ddev-upsun/issues/28) in [ddev/ddev-upsun](https://github.com/ddev/ddev-upsun)<br>
-6. ❗️ Opened issue [#20](https://github.com/ddev/ddev-pnpm/issues/20) in [ddev/ddev-pnpm](https://github.com/ddev/ddev-pnpm)<br>
-7. ❗️ Opened issue [#8](https://github.com/ddev/ddev-nvm/issues/8) in [ddev/ddev-nvm](https://github.com/ddev/ddev-nvm)<br>
-8. ✌️ Released [v1.25.6](https://github.com/ddev/ddev/releases/tag/v1.25.6) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-9. 💪 Opened PR [#785](undefined) in [ddev/ddev.com](https://github.com/ddev/ddev.com)<br>
-10. ✔️ Closed issue [#9149](https://github.com/ddev/ddev/issues/9149) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-11. 💪 Opened PR [#9159](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-12. 💬 Commented on [#9157](https://github.com/ddev/ddev/pull/9157#issuecomment-7047161910) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-13. 💪 Opened PR [#9158](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-14. 💬 Commented on [#441](https://github.com/ddev/ddev-intellij-plugin/issues/441#issuecomment-7038992229) in [ddev/ddev-intellij-plugin](https://github.com/ddev/ddev-intellij-plugin)<br>
-15. 💪 Opened PR [#9155](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-16. 💪 Opened PR [#9154](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-17. 💬 Commented on [#9153](https://github.com/ddev/ddev/pull/9153#discussion_r4641449599) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-18. 💬 Commented on [#9153](https://github.com/ddev/ddev/pull/9153#discussion_r4641448963) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-19. 👍 Approved [#9151](https://github.com/ddev/ddev/pull/9151#pullrequestreview-5991402286) in [ddev/ddev](https://github.com/ddev/ddev)<br>
-20. 🔴 Requested changes in [#9153](https://github.com/ddev/ddev/pull/9153#pullrequestreview-5991308609) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+1. 💬 Commented on [#9215](https://github.com/ddev/ddev/issues/9215#issuecomment-7276466573) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+2. ✔️ Closed issue [#9215](https://github.com/ddev/ddev/issues/9215) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+3. 💬 Commented on [#9083](https://github.com/ddev/ddev/pull/9083#issuecomment-7220285342) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+4. 💪 Opened PR [#9220](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+5. 💪 Opened PR [#9219](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+6. 💪 Opened PR [#9218](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+7. 💬 Commented on [#9083](https://github.com/ddev/ddev/pull/9083#issuecomment-7219800479) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+8. ❗️ Opened issue [#9217](https://github.com/ddev/ddev/issues/9217) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+9. 💬 Commented on [#9215](https://github.com/ddev/ddev/issues/9215#issuecomment-7218473653) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+10. 💬 Commented on [#9083](https://github.com/ddev/ddev/pull/9083#issuecomment-7218013854) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+11. 💬 Commented on [#9213](https://github.com/ddev/ddev/issues/9213#issuecomment-7216650221) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+12. 💪 Opened PR [#9216](undefined) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+13. ❗️ Opened issue [#9212](https://github.com/ddev/ddev/issues/9212) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+14. 💬 Commented on [#9083](https://github.com/ddev/ddev/pull/9083#issuecomment-7191843989) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+15. 💪 Opened PR [#791](undefined) in [ddev/ddev.com](https://github.com/ddev/ddev.com)<br>
+16. 💬 Commented on [#9140](https://github.com/ddev/ddev/pull/9140#discussion_r4695141947) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+17. 💬 Commented on [#65](https://github.com/ddev/github-action-setup-ddev/pull/65#discussion_r4695047445) in [ddev/github-action-setup-ddev](https://github.com/ddev/github-action-setup-ddev)<br>
+18. 💬 Commented on [#9164](https://github.com/ddev/ddev/pull/9164#discussion_r4694014743) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+19. 💬 Commented on [#9153](https://github.com/ddev/ddev/pull/9153#discussion_r4693906847) in [ddev/ddev](https://github.com/ddev/ddev)<br>
+20. 💬 Commented on [#9153](https://github.com/ddev/ddev/pull/9153#discussion_r4693906808) in [ddev/ddev](https://github.com/ddev/ddev)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
